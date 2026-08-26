@@ -3,7 +3,7 @@
  */
 globalThis.DECANT_MANAGED_CATALOG = {
   "version": 1,
-  "updatedAt": "2026-08-10T02:47:19.587Z",
+  "updatedAt": "2026-08-26T07:02:51.253Z",
   "brands": [
     {
       "id": "afnan",
@@ -1055,6 +1055,41 @@ globalThis.DECANT_MANAGED_CATALOG = {
         "woody"
       ],
       "similarProductIds": []
+    },
+    {
+      "id": "armaf-managed-club-de-nuit-blue-iconic",
+      "brandId": "armaf",
+      "brand": "Armaf",
+      "name": "Club de Nuit Blue Iconic",
+      "image": "images/products/armaf/club-de-nuit-blue-iconic.png",
+      "image2": "images/products/armaf/club-de-nuit-blue-iconic-decant.png",
+      "prices": {
+        "1ml": 75,
+        "2ml": 135,
+        "3ml": 195,
+        "5ml": 355
+      },
+      "concentration": "Eau de Parfum",
+      "gender": "Men",
+      "description": "It opens with a bright burst of grapefruit, lemon, mint, and pink pepper, followed by an elegant heart of ginger, nutmeg, jasmine, and melon. The dry-down combines incense, sandalwood, cedarwood, patchouli, labdanum, and amber, creating a smooth, masculine, and versatile scent.",
+      "topNotes": [],
+      "heartNotes": [],
+      "baseNotes": [],
+      "longevity": "",
+      "projection": "",
+      "inspiredBy": "Chanel Bleu de Chanel Eau de Parfum",
+      "longevityScore": 3,
+      "projectionScore": 3,
+      "accords": [
+        "citrus",
+        "woody",
+        "fresh spicy",
+        "amber",
+        "aromatic"
+      ],
+      "similarProductIds": [],
+      "recommended": true,
+      "outOfStock": false
     },
     {
       "id": "armaf-0152",
